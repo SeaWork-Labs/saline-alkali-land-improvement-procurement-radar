@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "盐碱地改良招投标商机雷达"
+display_name_en: "Saline-Alkali Land Improvement Procurement Radar"
+short_description: "查询盐碱地工程治理、排盐水利、改良材料及监测评价商机"
+description: "查询盐碱地改良招采线索，按明确盐碱地对象和采购活动证据区分工程治理、排盐水利、改良材料、农艺示范、监测评价和管护服务，并排除一般土地整治、高标准农田、污染土修复、土地流转及孤立肥料设备噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $saline-alkali-land-improvement-procurement-radar 查询盐碱地改良商机，并保留治理面积、盐碱化基线、技术路线、材料施用、监测验收和费用口径的核验状态。"
+examples_zh:
+  - "查全国近30天盐碱地改良项目，先看第1页。"
+  - "查山东盐碱耕地治理、暗管排盐、土壤改良剂和监测评价商机。"
+  - "分析近6个月盐碱地改良中标线索，说明治理面积、技术路线和费用口径。"
+examples_en:
+  - "Find nationwide saline-alkali land improvement tenders from the past 30 days, starting with page one."
+  - "Find saline farmland treatment, subsurface drainage, amendment and monitoring opportunities in Shandong."
+  - "Analyze six months of saline-alkali land improvement awards and state area, treatment route and amount bases."
+interface:
+  display_name: "盐碱地改良招投标商机雷达"
+  short_description: "查询盐碱地工程治理、排盐水利、改良材料及监测评价商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $saline-alkali-land-improvement-procurement-radar 查询盐碱地改良商机。"
